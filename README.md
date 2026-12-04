@@ -8,18 +8,7 @@ Sửa lỗi chữ tiếng Việt hiện thành ô vuông (▯) trong Chrome, Fir
 
 ## Cài đặt
 
-Repo này để **riêng tư**, nên máy cài phải có quyền truy cập repo. Có hai cách.
-
-### Cách 1: dùng GitHub CLI (`gh`)
-
-```bash
-gh auth login
-gh repo clone ivanovmarcus0910/linux-vietnamese-font-fix
-cd linux-vietnamese-font-fix
-./install.sh
-```
-
-### Cách 2: dùng git
+### Cách 1: dùng git
 
 ```bash
 git clone https://github.com/ivanovmarcus0910/linux-vietnamese-font-fix.git
@@ -27,21 +16,12 @@ cd linux-vietnamese-font-fix
 ./install.sh
 ```
 
-Khi được hỏi mật khẩu, dùng **Personal Access Token** của GitHub chứ không phải mật khẩu tài khoản.
+### Cách 2: không có git
 
-### Máy không có tài khoản GitHub
-
-Trên máy đã có repo, nén lại:
+Vào trang repo, bấm **Code → Download ZIP**, giải nén, mở terminal trong thư mục vừa giải nén rồi chạy:
 
 ```bash
-git archive --format=tar.gz -o vn-font-fix.tar.gz HEAD
-```
-
-Chép file đó sang máy kia (USB, Zalo, Drive...), rồi chạy:
-
-```bash
-mkdir vn-font-fix && tar -xzf vn-font-fix.tar.gz -C vn-font-fix
-cd vn-font-fix && ./install.sh
+bash install.sh
 ```
 
 Sau khi cài: **tắt hẳn trình duyệt** (cả tiến trình nền, ví dụ `pkill chrome`) và các app như Discord, VS Code, Claude rồi mở lại. App chỉ đọc cấu hình font khi khởi động.
