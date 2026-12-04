@@ -56,7 +56,7 @@ Kiểm tra: mở file `test.html` trong trình duyệt. Không còn ô vuông l�
 | `./install.sh --system` | Cài cho mọi người dùng, vào `/etc/fonts/conf.d` (cần sudo) |
 | `./install.sh --no-packages` | Không cài thêm gói font, chỉ chép cấu hình |
 
-Script chỉ dùng `sudo` khi máy còn thiếu font Liberation, DejaVu hoặc Noto, hoặc khi chạy với `--system`. Hỗ trợ Ubuntu/Debian/Mint (apt), Fedora (dnf), Arch/Manjaro (pacman), openSUSE (zypper).
+Script chỉ dùng `sudo` khi máy còn thiếu font Liberation Sans hoặc DejaVu Serif, hoặc khi chạy với `--system`. Hỗ trợ Ubuntu/Debian/Mint (apt), Fedora (dnf), Arch/Manjaro (pacman), openSUSE (zypper).
 
 ## Gỡ cài đặt
 
@@ -83,4 +83,4 @@ fc-match ':charset=1d41a'          # nên ra: DejaVu Serif
 
 ## Lưu ý
 
-Bước 2 ẩn các font toán học khỏi toàn bộ hệ thống. Nếu bạn cần hiển thị công thức toán (LaTeX, MathML) bằng các font đó, hãy xóa file `31-no-math-fallback.conf`.
+File `31-no-math-fallback.conf` ẩn các font toán học khỏi mọi ứng dụng. Nếu bạn cần hiển thị công thức toán (LaTeX, MathML) bằng các font đó, hãy xóa file đó trong `~/.config/fontconfig/conf.d` (hoặc `/etc/fonts/conf.d`) rồi chạy `fc-cache -f`.
